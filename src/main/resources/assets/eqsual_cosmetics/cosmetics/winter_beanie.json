@@ -1,0 +1,108 @@
+{
+ "name": "Winter Beanie",
+ "category": "hats",
+ "order": 15,
+ "og": true,
+ "tags": [
+  "winter",
+  "cold",
+  "knit",
+  "snow",
+  "hat",
+  "cozy"
+ ],
+ "fullbright": false,
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cuff",
+   "origin": [
+    -4.5,
+    -9,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    9
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.3
+  },
+  {
+   "name": "b1",
+   "origin": [
+    -4.5,
+    -11,
+    -4.5
+   ],
+   "size": [
+    9,
+    2,
+    9
+   ],
+   "uv": [
+    0,
+    11
+   ],
+   "inflate": 0.15
+  },
+  {
+   "name": "b2",
+   "origin": [
+    -4,
+    -12.5,
+    -4
+   ],
+   "size": [
+    8,
+    2,
+    8
+   ],
+   "uv": [
+    0,
+    22
+   ]
+  },
+  {
+   "name": "b3",
+   "origin": [
+    -3,
+    -13.5,
+    -3
+   ],
+   "size": [
+    6,
+    1,
+    6
+   ],
+   "uv": [
+    32,
+    22
+   ]
+  },
+  {
+   "name": "pom",
+   "origin": [
+    -2,
+    -16.5,
+    -2
+   ],
+   "size": [
+    4,
+    3,
+    4
+   ],
+   "uv": [
+    0,
+    32
+   ]
+  }
+ ]
+}

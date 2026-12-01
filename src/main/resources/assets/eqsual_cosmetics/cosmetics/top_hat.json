@@ -1,0 +1,107 @@
+{
+ "name": "Top Hat",
+ "category": "hats",
+ "order": 14,
+ "og": true,
+ "tags": [
+  "formal",
+  "fancy",
+  "gentleman",
+  "magic",
+  "hat"
+ ],
+ "fullbright": false,
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "brim",
+   "origin": [
+    -5.5,
+    -9.5,
+    -5.5
+   ],
+   "size": [
+    11,
+    1,
+    11
+   ],
+   "uv": [
+    0,
+    15
+   ]
+  },
+  {
+   "name": "body",
+   "origin": [
+    -4,
+    -16.5,
+    -4
+   ],
+   "size": [
+    8,
+    7,
+    8
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "top",
+   "origin": [
+    -4,
+    -17.5,
+    -4
+   ],
+   "size": [
+    8,
+    1,
+    8
+   ],
+   "uv": [
+    32,
+    27
+   ],
+   "inflate": 0.25
+  },
+  {
+   "name": "ribbon",
+   "origin": [
+    -4,
+    -11.5,
+    -4
+   ],
+   "size": [
+    8,
+    2,
+    8
+   ],
+   "uv": [
+    0,
+    27
+   ],
+   "inflate": 0.25
+  },
+  {
+   "name": "buckle",
+   "origin": [
+    -1.5,
+    -12,
+    -4.75
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    37
+   ]
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "name": "Cardboard Bag Mask",
+ "category": "masks",
+ "order": 18,
+ "og": false,
+ "tags": [
+  "bag",
+  "paper",
+  "box",
+  "mask",
+  "anonymous",
+  "cardboard"
+ ],
+ "fullbright": false,
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "bag",
+   "origin": [
+    -5,
+    -11,
+    -5
+   ],
+   "size": [
+    10,
+    12,
+    10
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "fold1",
+   "origin": [
+    -4,
+    -13,
+    -4
+   ],
+   "size": [
+    8,
+    2,
+    8
+   ],
+   "uv": [
+    0,
+    22
+   ]
+  },
+  {
+   "name": "fold2",
+   "origin": [
+    -3,
+    -14,
+    -3
+   ],
+   "size": [
+    6,
+    1,
+    6
+   ],
+   "uv": [
+    32,
+    22
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "name": "Pumpkin Head",
+ "category": "seasonal",
+ "order": 7,
+ "og": true,
+ "tags": [
+  "halloween",
+  "jack-o-lantern",
+  "spooky",
+  "mask",
+  "autumn"
+ ],
+ "fullbright": false,
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "body",
+   "origin": [
+    -5,
+    -9.5,
+    -5
+   ],
+   "size": [
+    10,
+    10,
+    10
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "stem",
+   "origin": [
+    -1,
+    -12.5,
+    -1
+   ],
+   "size": [
+    2,
+    3,
+    2
+   ],
+   "uv": [
+    40,
+    0
+   ]
+  },
+  {
+   "name": "leaf",
+   "origin": [
+    1,
+    -11.5,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "name": "Bunny Ears",
+ "category": "animal",
+ "order": 10,
+ "og": true,
+ "tags": [
+  "rabbit",
+  "easter",
+  "cute",
+  "animal"
+ ],
+ "fullbright": false,
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "ear",
+   "origin": [
+    0.5,
+    -18.5,
+    -0.5
+   ],
+   "size": [
+    3,
+    10,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "pivot": [
+    2,
+    -8.5,
+    0
+   ],
+   "rotation": [
+    -6,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "fluff",
+   "origin": [
+    0,
+    -10,
+    -1
+   ],
+   "size": [
+    4,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "ear_r",
+   "origin": [
+    -3.5,
+    -18.5,
+    -0.5
+   ],
+   "size": [
+    3,
+    10,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ],
+   "pivot": [
+    -2,
+    -8.5,
+    0
+   ],
+   "rotation": [
+    -6,
+    0,
+    -8
+   ]
+  },
+  {
+   "name": "fluff_r",
+   "origin": [
+    -4,
+    -10,
+    -1
+   ],
+   "size": [
+    4,
+    2,
+    2
+   ],
+   "uv": [
+    28,
+    0
+   ]
+  }
+ ]
+}

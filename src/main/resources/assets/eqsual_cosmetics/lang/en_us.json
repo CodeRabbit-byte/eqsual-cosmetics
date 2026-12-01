@@ -1,0 +1,22 @@
+{
+  "key.eqsual_cosmetics.open_menu": "Open Cosmetics Menu",
+  "key.category.eqsual_cosmetics.main": "eqsual Cosmetics",
+
+  "eqsual_cosmetics.menu.search": "Search cosmetics...",
+  "eqsual_cosmetics.menu.count": "%s of %s cosmetics",
+  "eqsual_cosmetics.menu.equip": "Equip",
+  "eqsual_cosmetics.menu.equipped": "Equipped",
+  "eqsual_cosmetics.menu.unequip": "Unequip",
+  "eqsual_cosmetics.menu.nothing_selected": "Nothing selected",
+  "eqsual_cosmetics.menu.none_equipped": "Nothing equipped",
+  "eqsual_cosmetics.menu.empty": "No cosmetics found",
+
+  "eqsual_cosmetics.filter.all": "All",
+  "eqsual_cosmetics.filter.og": "OG 16",
+  "eqsual_cosmetics.filter.crowns": "Crowns",
+  "eqsual_cosmetics.filter.hats": "Hats",
+  "eqsual_cosmetics.filter.seasonal": "Seasonal",
+  "eqsual_cosmetics.filter.animal": "Animal",
+  "eqsual_cosmetics.filter.fantasy": "Fantasy",
+  "eqsual_cosmetics.filter.masks": "Masks"
+}
