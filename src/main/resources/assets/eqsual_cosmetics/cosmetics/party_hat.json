@@ -1,5 +1,6 @@
 {
  "name": "Party Hat",
+ "slot": "head",
  "category": "hats",
  "order": 16,
  "og": true,
@@ -11,6 +12,7 @@
   "hat"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

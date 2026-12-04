@@ -32,6 +32,16 @@ public final class CosmeticRegistry {
         return sorted;
     }
 
+    public static List<Cosmetic> inSlot(Slot slot) {
+        List<Cosmetic> out = new ArrayList<>();
+        for (Cosmetic c : sorted) {
+            if (c.slot() == slot) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
     @Nullable
     public static Cosmetic get(@Nullable String key) {
         return key == null ? null : byKey.get(key);

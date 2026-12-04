@@ -1,0 +1,40 @@
+{
+ "name": "White Cat Cape",
+ "slot": "cape",
+ "category": "cats",
+ "order": 54,
+ "og": false,
+ "tags": [
+  "white",
+  "cat",
+  "snow",
+  "kitty",
+  "blue",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

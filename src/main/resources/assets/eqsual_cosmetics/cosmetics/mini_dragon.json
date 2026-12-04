@@ -1,0 +1,469 @@
+{
+ "name": "Mini Dragon",
+ "slot": "shoulder",
+ "category": "fantasy",
+ "order": 44,
+ "og": false,
+ "tags": [
+  "dragon",
+  "red",
+  "baby",
+  "fire",
+  "pet",
+  "fantasy"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "body",
+   "origin": [
+    4.5,
+    -3,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "belly",
+   "origin": [
+    5,
+    -2.5,
+    -2
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ]
+  },
+  {
+   "name": "head",
+   "origin": [
+    4,
+    -7,
+    -2.5
+   ],
+   "size": [
+    4,
+    4,
+    4
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "snout",
+   "origin": [
+    5,
+    -5,
+    -3.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "horn_l",
+   "origin": [
+    7,
+    -9,
+    -1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    34,
+    0
+   ]
+  },
+  {
+   "name": "horn_r",
+   "origin": [
+    4,
+    -9,
+    -1
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ]
+  },
+  {
+   "name": "spike1",
+   "origin": [
+    5.5,
+    -4,
+    1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    8
+   ]
+  },
+  {
+   "name": "spike2",
+   "origin": [
+    5.5,
+    -3,
+    1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    8
+   ]
+  },
+  {
+   "name": "mwl",
+   "empty": true,
+   "pivot": [
+    7.5,
+    -2.5,
+    1.5
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "z",
+    "amp": 22,
+    "speed": 0.4,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "mwl_0_2",
+   "parent": "mwl",
+   "origin": [
+    2.0,
+    -2,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    20,
+    8
+   ]
+  },
+  {
+   "name": "mwl_1_1",
+   "parent": "mwl",
+   "origin": [
+    1.0,
+    -1,
+    0.0
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    8
+   ]
+  },
+  {
+   "name": "mwl_2_0",
+   "parent": "mwl",
+   "origin": [
+    0.0,
+    0,
+    0.0
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    30,
+    8
+   ]
+  },
+  {
+   "name": "mwr",
+   "empty": true,
+   "pivot": [
+    4.5,
+    -2.5,
+    1.5
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "z",
+    "amp": -22,
+    "speed": 0.4,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "mwr_0_2",
+   "parent": "mwr",
+   "origin": [
+    -3.0,
+    -2,
+    0.0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    38,
+    8
+   ]
+  },
+  {
+   "name": "mwr_1_1",
+   "parent": "mwr",
+   "origin": [
+    -3.0,
+    -1,
+    0.0
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    8
+   ]
+  },
+  {
+   "name": "mwr_2_0",
+   "parent": "mwr",
+   "origin": [
+    -3.0,
+    0,
+    0.0
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    48,
+    8
+   ]
+  },
+  {
+   "name": "mt0",
+   "origin": [
+    5.5,
+    -2,
+    1.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "pivot": [
+    6,
+    -1.5,
+    1.5
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 14,
+    "speed": 0.14,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.6,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "mt1",
+   "parent": "mt0",
+   "origin": [
+    -0.5,
+    -0.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    48,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    2
+   ],
+   "rotation": [
+    30,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 14,
+    "speed": 0.14,
+    "phase": 0.6,
+    "offset": 0.0,
+    "walk": 0.6,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "mt2",
+   "parent": "mt1",
+   "origin": [
+    -0.5,
+    -0.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    54,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    2
+   ],
+   "rotation": [
+    30,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 14,
+    "speed": 0.14,
+    "phase": 1.2,
+    "offset": 0.0,
+    "walk": 0.6,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "mt3",
+   "parent": "mt2",
+   "origin": [
+    -0.5,
+    -0.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    8
+   ],
+   "pivot": [
+    0,
+    0,
+    2
+   ],
+   "rotation": [
+    25,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 14,
+    "speed": 0.14,
+    "phase": 1.7999999999999998,
+    "offset": 0.0,
+    "walk": 0.6,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  }
+ ]
+}

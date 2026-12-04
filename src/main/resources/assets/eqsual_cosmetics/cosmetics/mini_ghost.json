@@ -1,0 +1,415 @@
+{
+ "name": "Mini Ghost",
+ "slot": "shoulder",
+ "category": "spooky",
+ "order": 45,
+ "og": false,
+ "tags": [
+  "ghost",
+  "boo",
+  "scarf",
+  "spooky",
+  "halloween",
+  "friendly"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "sg",
+   "empty": true,
+   "pivot": [
+    6,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.5,
+    "speed": 0.1,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "sg_0_1",
+   "parent": "sg",
+   "origin": [
+    -2,
+    -8,
+    -1.5
+   ],
+   "size": [
+    4,
+    1,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "sg_1_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -7,
+    -1.5
+   ],
+   "size": [
+    6,
+    1,
+    3
+   ],
+   "uv": [
+    14,
+    0
+   ]
+  },
+  {
+   "name": "sg_2_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -6,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    32,
+    0
+   ]
+  },
+  {
+   "name": "sg_2_1",
+   "parent": "sg",
+   "origin": [
+    -2,
+    -6,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    40,
+    0
+   ]
+  },
+  {
+   "name": "sg_2_2",
+   "parent": "sg",
+   "origin": [
+    -1,
+    -6,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    48,
+    0
+   ]
+  },
+  {
+   "name": "sg_2_4",
+   "parent": "sg",
+   "origin": [
+    1,
+    -6,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "sg_2_5",
+   "parent": "sg",
+   "origin": [
+    2,
+    -6,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    8,
+    4
+   ]
+  },
+  {
+   "name": "sg_3_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -5,
+    -1.5
+   ],
+   "size": [
+    6,
+    1,
+    3
+   ],
+   "uv": [
+    16,
+    4
+   ]
+  },
+  {
+   "name": "sg_4_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -4,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    34,
+    4
+   ]
+  },
+  {
+   "name": "sg_4_2",
+   "parent": "sg",
+   "origin": [
+    -1,
+    -4,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    44,
+    4
+   ]
+  },
+  {
+   "name": "sg_4_4",
+   "parent": "sg",
+   "origin": [
+    1,
+    -4,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    54,
+    4
+   ]
+  },
+  {
+   "name": "sg_5_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -3,
+    -1.5
+   ],
+   "size": [
+    6,
+    1,
+    3
+   ],
+   "uv": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "sg_6_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -2,
+    -1.5
+   ],
+   "size": [
+    6,
+    1,
+    3
+   ],
+   "uv": [
+    18,
+    8
+   ]
+  },
+  {
+   "name": "sg_7_0",
+   "parent": "sg",
+   "origin": [
+    -3,
+    -1,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    36,
+    8
+   ]
+  },
+  {
+   "name": "sg_7_2",
+   "parent": "sg",
+   "origin": [
+    -1,
+    -1,
+    -1.5
+   ],
+   "size": [
+    2,
+    1,
+    3
+   ],
+   "uv": [
+    44,
+    8
+   ]
+  },
+  {
+   "name": "sg_7_5",
+   "parent": "sg",
+   "origin": [
+    2,
+    -1,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    54,
+    8
+   ]
+  },
+  {
+   "name": "sga",
+   "parent": "sg",
+   "empty": true,
+   "pivot": [
+    3.5,
+    -4,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "z",
+    "amp": 25,
+    "speed": 0.3,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "sga_arm",
+   "parent": "sga",
+   "origin": [
+    -1,
+    -2,
+    -0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    0,
+    12
+   ]
+  },
+  {
+   "name": "sgb",
+   "parent": "sg",
+   "empty": true,
+   "pivot": [
+    8.5,
+    -4,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "z",
+    "amp": -25,
+    "speed": 0.3,
+    "phase": 1.5,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "sgb_arm",
+   "parent": "sgb",
+   "origin": [
+    0,
+    -2,
+    -0.5
+   ],
+   "size": [
+    1,
+    2,
+    1
+   ],
+   "uv": [
+    4,
+    12
+   ]
+  }
+ ]
+}

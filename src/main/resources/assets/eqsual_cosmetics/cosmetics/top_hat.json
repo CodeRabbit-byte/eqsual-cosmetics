@@ -1,5 +1,6 @@
 {
  "name": "Top Hat",
+ "slot": "head",
  "category": "hats",
  "order": 14,
  "og": true,
@@ -11,6 +12,7 @@
   "hat"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

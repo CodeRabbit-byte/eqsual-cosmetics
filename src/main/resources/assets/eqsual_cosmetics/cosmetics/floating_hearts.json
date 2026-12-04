@@ -1,0 +1,557 @@
+{
+ "name": "Floating Hearts",
+ "slot": "floating",
+ "category": "cute",
+ "order": 37,
+ "og": false,
+ "tags": [
+  "heart",
+  "love",
+  "pink",
+  "cute",
+  "valentine",
+  "orbit"
+ ],
+ "fullbright": true,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "hA",
+   "empty": true,
+   "pivot": [
+    0,
+    4,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.035,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 9,
+    "bob": 1.6,
+    "bob_speed": 0.09,
+    "face": true
+   }
+  },
+  {
+   "name": "hA_0_1",
+   "parent": "hA",
+   "origin": [
+    -2.5,
+    -3,
+    -1.0
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "hA_0_4",
+   "parent": "hA",
+   "origin": [
+    0.5,
+    -3,
+    -1.0
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    8,
+    0
+   ]
+  },
+  {
+   "name": "hA_1_0",
+   "parent": "hA",
+   "origin": [
+    -3.5,
+    -2,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "hA_1_1",
+   "parent": "hA",
+   "origin": [
+    -2.5,
+    -2,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    22,
+    0
+   ]
+  },
+  {
+   "name": "hA_1_2",
+   "parent": "hA",
+   "origin": [
+    -1.5,
+    -2,
+    -1.0
+   ],
+   "size": [
+    5,
+    1,
+    2
+   ],
+   "uv": [
+    28,
+    0
+   ]
+  },
+  {
+   "name": "hA_2_0",
+   "parent": "hA",
+   "origin": [
+    -3.5,
+    -1,
+    -1.0
+   ],
+   "size": [
+    6,
+    1,
+    2
+   ],
+   "uv": [
+    42,
+    0
+   ]
+  },
+  {
+   "name": "hA_2_6",
+   "parent": "hA",
+   "origin": [
+    2.5,
+    -1,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    58,
+    0
+   ]
+  },
+  {
+   "name": "hA_3_1",
+   "parent": "hA",
+   "origin": [
+    -2.5,
+    0,
+    -1.0
+   ],
+   "size": [
+    4,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "hA_3_5",
+   "parent": "hA",
+   "origin": [
+    1.5,
+    0,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    12,
+    3
+   ]
+  },
+  {
+   "name": "hA_4_2",
+   "parent": "hA",
+   "origin": [
+    -1.5,
+    1,
+    -1.0
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    18,
+    3
+   ]
+  },
+  {
+   "name": "hA_4_4",
+   "parent": "hA",
+   "origin": [
+    0.5,
+    1,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    26,
+    3
+   ]
+  },
+  {
+   "name": "hA_5_3",
+   "parent": "hA",
+   "origin": [
+    -0.5,
+    2,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    32,
+    3
+   ]
+  },
+  {
+   "name": "hB",
+   "empty": true,
+   "pivot": [
+    0,
+    12,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.045,
+    "phase": 2.1,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 8,
+    "bob": 1.2,
+    "bob_speed": 0.12,
+    "face": true
+   }
+  },
+  {
+   "name": "hB_0_1",
+   "parent": "hB",
+   "origin": [
+    -1.5,
+    -2.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    38,
+    3
+   ]
+  },
+  {
+   "name": "hB_0_3",
+   "parent": "hB",
+   "origin": [
+    0.5,
+    -2.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    44,
+    3
+   ]
+  },
+  {
+   "name": "hB_1_0",
+   "parent": "hB",
+   "origin": [
+    -2.5,
+    -1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    50,
+    3
+   ]
+  },
+  {
+   "name": "hB_1_1",
+   "parent": "hB",
+   "origin": [
+    -1.5,
+    -1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    56,
+    3
+   ]
+  },
+  {
+   "name": "hB_1_2",
+   "parent": "hB",
+   "origin": [
+    -0.5,
+    -1.5,
+    -1.0
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "hB_2_0",
+   "parent": "hB",
+   "origin": [
+    -2.5,
+    -0.5,
+    -1.0
+   ],
+   "size": [
+    4,
+    1,
+    2
+   ],
+   "uv": [
+    10,
+    6
+   ]
+  },
+  {
+   "name": "hB_2_4",
+   "parent": "hB",
+   "origin": [
+    1.5,
+    -0.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    22,
+    6
+   ]
+  },
+  {
+   "name": "hB_3_1",
+   "parent": "hB",
+   "origin": [
+    -1.5,
+    0.5,
+    -1.0
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    28,
+    6
+   ]
+  },
+  {
+   "name": "hB_3_3",
+   "parent": "hB",
+   "origin": [
+    0.5,
+    0.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    36,
+    6
+   ]
+  },
+  {
+   "name": "hB_4_2",
+   "parent": "hB",
+   "origin": [
+    -0.5,
+    1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    42,
+    6
+   ]
+  },
+  {
+   "name": "hC",
+   "empty": true,
+   "pivot": [
+    0,
+    8,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.03,
+    "phase": 4.2,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 10,
+    "bob": 2.0,
+    "bob_speed": 0.07,
+    "face": true
+   }
+  },
+  {
+   "name": "hC_0_0",
+   "parent": "hC",
+   "origin": [
+    -1.5,
+    -1.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    48,
+    6
+   ]
+  },
+  {
+   "name": "hC_0_2",
+   "parent": "hC",
+   "origin": [
+    0.5,
+    -1.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    52,
+    6
+   ]
+  },
+  {
+   "name": "hC_1_0",
+   "parent": "hC",
+   "origin": [
+    -1.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    56,
+    6
+   ]
+  },
+  {
+   "name": "hC_2_1",
+   "parent": "hC",
+   "origin": [
+    -0.5,
+    0.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    9
+   ]
+  }
+ ]
+}

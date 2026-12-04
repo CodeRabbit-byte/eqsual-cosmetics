@@ -1,0 +1,41 @@
+{
+ "name": "Panda Cape",
+ "slot": "cape",
+ "category": "animals",
+ "order": 58,
+ "og": false,
+ "tags": [
+  "panda",
+  "bamboo",
+  "bear",
+  "china",
+  "black",
+  "white",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

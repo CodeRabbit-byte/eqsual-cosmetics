@@ -1,5 +1,6 @@
 {
  "name": "Fire Crown",
+ "slot": "head",
  "category": "crowns",
  "order": 4,
  "og": true,
@@ -10,6 +11,7 @@
   "glow"
  ],
  "fullbright": true,
+ "motion": "none",
  "texture_size": [
   64,
   64

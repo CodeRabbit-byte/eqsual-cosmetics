@@ -1,0 +1,40 @@
+{
+ "name": "Cute Clouds Cape",
+ "slot": "cape",
+ "category": "cute",
+ "order": 49,
+ "og": false,
+ "tags": [
+  "cloud",
+  "sky",
+  "blue",
+  "soft",
+  "cute",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

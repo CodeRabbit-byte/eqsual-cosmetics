@@ -1,5 +1,6 @@
 {
  "name": "Halo",
+ "slot": "head",
  "category": "fantasy",
  "order": 12,
  "og": true,
@@ -10,6 +11,7 @@
   "heaven"
  ],
  "fullbright": true,
+ "motion": "none",
  "texture_size": [
   64,
   64

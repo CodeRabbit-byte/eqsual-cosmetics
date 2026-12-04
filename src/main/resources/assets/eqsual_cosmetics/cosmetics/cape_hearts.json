@@ -1,0 +1,39 @@
+{
+ "name": "Pink Hearts Cape",
+ "slot": "cape",
+ "category": "cute",
+ "order": 47,
+ "og": false,
+ "tags": [
+  "pink",
+  "hearts",
+  "love",
+  "cute",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

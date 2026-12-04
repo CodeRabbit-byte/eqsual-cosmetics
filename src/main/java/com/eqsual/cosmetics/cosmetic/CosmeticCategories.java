@@ -1,5 +1,6 @@
 package com.eqsual.cosmetics.cosmetic;
 
+import com.eqsual.cosmetics.state.CosmeticConfig;
 import net.minecraft.client.resource.language.I18n;
 import net.minecraft.text.Text;
 
@@ -9,26 +10,31 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Set;
 
-/** Category filter handling. Unknown categories from resource packs show up automatically. */
+/** Category filters. Unknown categories (from resource packs) show up automatically. */
 public final class CosmeticCategories {
     public static final String ALL = "all";
     public static final String OG = "og";
 
-    private static final List<String> PREFERRED_ORDER =
-            List.of("crowns", "hats", "seasonal", "animal", "fantasy", "masks");
+    private static final List<String> PREFERRED_ORDER = List.of(
+            "crowns", "hats", "accessories", "animal", "masks", "wings", "backpacks", "pets", "cats", "dogs",
+            "animals", "cute", "magic", "nature", "spooky", "seasonal", "fantasy");
 
     private CosmeticCategories() {
     }
 
-    /** Filter ids in display order: All, OG 16, then every category that has cosmetics. */
-    public static List<String> filters() {
+    /** Filters for a page: All, OG 16 (if any OG cosmetic is in scope), then each category in scope. */
+    public static List<String> filtersFor(List<Cosmetic> scope) {
         Set<String> present = new LinkedHashSet<>();
-        for (Cosmetic c : CosmeticRegistry.all()) {
+        boolean og = false;
+        for (Cosmetic c : scope) {
             present.add(c.definition().category());
+            og |= c.definition().og();
         }
         List<String> out = new ArrayList<>();
         out.add(ALL);
-        out.add(OG);
+        if (og) {
+            out.add(OG);
+        }
         for (String id : PREFERRED_ORDER) {
             if (present.remove(id)) {
                 out.add(id);
@@ -54,5 +60,9 @@ public final class CosmeticCategories {
             case OG -> c.definition().og();
             default -> c.definition().category().equals(filter);
         };
+    }
+
+    public static boolean isFavorite(Cosmetic c) {
+        return CosmeticConfig.isFavorite(c.key());
     }
 }

@@ -1,5 +1,6 @@
 {
  "name": "Witch Hat",
+ "slot": "head",
  "category": "seasonal",
  "order": 8,
  "og": true,
@@ -11,6 +12,7 @@
   "hat"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

@@ -1,5 +1,6 @@
 {
  "name": "Devil Horns",
+ "slot": "head",
  "category": "fantasy",
  "order": 9,
  "og": true,
@@ -10,6 +11,7 @@
   "spooky"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

@@ -1,5 +1,6 @@
 {
  "name": "Royal Crown",
+ "slot": "head",
  "category": "crowns",
  "order": 2,
  "og": true,
@@ -10,6 +11,7 @@
   "gold"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

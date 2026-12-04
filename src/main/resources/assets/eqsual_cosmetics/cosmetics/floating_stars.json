@@ -1,0 +1,707 @@
+{
+ "name": "Floating Stars",
+ "slot": "floating",
+ "category": "magic",
+ "order": 38,
+ "og": false,
+ "tags": [
+  "star",
+  "sparkle",
+  "night",
+  "magic",
+  "gold",
+  "orbit"
+ ],
+ "fullbright": true,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "s0",
+   "empty": true,
+   "pivot": [
+    0,
+    3,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.03,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 9,
+    "bob": 1.5,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "s0_spin",
+   "parent": "s0",
+   "empty": true,
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.08,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "s0_0_2",
+   "parent": "s0_spin",
+   "origin": [
+    -0.5,
+    -2.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "s0_1_1",
+   "parent": "s0_spin",
+   "origin": [
+    -1.5,
+    -1.5,
+    -1.0
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    6,
+    0
+   ]
+  },
+  {
+   "name": "s0_2_0",
+   "parent": "s0_spin",
+   "origin": [
+    -2.5,
+    -0.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "s0_2_1",
+   "parent": "s0_spin",
+   "origin": [
+    -1.5,
+    -0.5,
+    -1.0
+   ],
+   "size": [
+    4,
+    1,
+    2
+   ],
+   "uv": [
+    22,
+    0
+   ]
+  },
+  {
+   "name": "s0_3_1",
+   "parent": "s0_spin",
+   "origin": [
+    -1.5,
+    0.5,
+    -1.0
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    34,
+    0
+   ]
+  },
+  {
+   "name": "s0_4_1",
+   "parent": "s0_spin",
+   "origin": [
+    -1.5,
+    1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    44,
+    0
+   ]
+  },
+  {
+   "name": "s0_4_3",
+   "parent": "s0_spin",
+   "origin": [
+    0.5,
+    1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    50,
+    0
+   ]
+  },
+  {
+   "name": "s1",
+   "empty": true,
+   "pivot": [
+    0,
+    14,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.04,
+    "phase": 3.1,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 8,
+    "bob": 1.5,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "s1_spin",
+   "parent": "s1",
+   "empty": true,
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.08,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "s1_0_2",
+   "parent": "s1_spin",
+   "origin": [
+    -0.5,
+    -2.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    56,
+    0
+   ]
+  },
+  {
+   "name": "s1_1_1",
+   "parent": "s1_spin",
+   "origin": [
+    -1.5,
+    -1.5,
+    -1.0
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "s1_2_0",
+   "parent": "s1_spin",
+   "origin": [
+    -2.5,
+    -0.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    10,
+    3
+   ]
+  },
+  {
+   "name": "s1_2_1",
+   "parent": "s1_spin",
+   "origin": [
+    -1.5,
+    -0.5,
+    -1.0
+   ],
+   "size": [
+    4,
+    1,
+    2
+   ],
+   "uv": [
+    16,
+    3
+   ]
+  },
+  {
+   "name": "s1_3_1",
+   "parent": "s1_spin",
+   "origin": [
+    -1.5,
+    0.5,
+    -1.0
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    28,
+    3
+   ]
+  },
+  {
+   "name": "s1_4_1",
+   "parent": "s1_spin",
+   "origin": [
+    -1.5,
+    1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    38,
+    3
+   ]
+  },
+  {
+   "name": "s1_4_3",
+   "parent": "s1_spin",
+   "origin": [
+    0.5,
+    1.5,
+    -1.0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    44,
+    3
+   ]
+  },
+  {
+   "name": "k0",
+   "empty": true,
+   "pivot": [
+    0,
+    9,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.05,
+    "phase": 1.6,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 10,
+    "bob": 2.0,
+    "bob_speed": 0.15,
+    "face": false
+   }
+  },
+  {
+   "name": "k0_spin",
+   "parent": "k0",
+   "empty": true,
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": -0.1,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "k0_0_2",
+   "parent": "k0_spin",
+   "origin": [
+    -0.5,
+    -2.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    50,
+    3
+   ]
+  },
+  {
+   "name": "k0_1_2",
+   "parent": "k0_spin",
+   "origin": [
+    -0.5,
+    -1.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    54,
+    3
+   ]
+  },
+  {
+   "name": "k0_2_0",
+   "parent": "k0_spin",
+   "origin": [
+    -2.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    58,
+    3
+   ]
+  },
+  {
+   "name": "k0_2_2",
+   "parent": "k0_spin",
+   "origin": [
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "k0_2_3",
+   "parent": "k0_spin",
+   "origin": [
+    0.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    4,
+    6
+   ]
+  },
+  {
+   "name": "k0_3_2",
+   "parent": "k0_spin",
+   "origin": [
+    -0.5,
+    0.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    10,
+    6
+   ]
+  },
+  {
+   "name": "k0_4_2",
+   "parent": "k0_spin",
+   "origin": [
+    -0.5,
+    1.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    14,
+    6
+   ]
+  },
+  {
+   "name": "k1",
+   "empty": true,
+   "pivot": [
+    0,
+    18,
+    0
+   ],
+   "anim": {
+    "type": "orbit",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": 0.06,
+    "phase": 4.6,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 7,
+    "bob": 2.0,
+    "bob_speed": 0.15,
+    "face": false
+   }
+  },
+  {
+   "name": "k1_spin",
+   "parent": "k1",
+   "empty": true,
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "spin",
+    "axis": "y",
+    "amp": 0.0,
+    "speed": -0.1,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "k1_0_2",
+   "parent": "k1_spin",
+   "origin": [
+    -0.5,
+    -2.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    18,
+    6
+   ]
+  },
+  {
+   "name": "k1_1_2",
+   "parent": "k1_spin",
+   "origin": [
+    -0.5,
+    -1.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    6
+   ]
+  },
+  {
+   "name": "k1_2_0",
+   "parent": "k1_spin",
+   "origin": [
+    -2.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    6
+   ]
+  },
+  {
+   "name": "k1_2_2",
+   "parent": "k1_spin",
+   "origin": [
+    -0.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    6
+   ]
+  },
+  {
+   "name": "k1_2_3",
+   "parent": "k1_spin",
+   "origin": [
+    0.5,
+    -0.5,
+    -0.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    36,
+    6
+   ]
+  },
+  {
+   "name": "k1_3_2",
+   "parent": "k1_spin",
+   "origin": [
+    -0.5,
+    0.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    42,
+    6
+   ]
+  },
+  {
+   "name": "k1_4_2",
+   "parent": "k1_spin",
+   "origin": [
+    -0.5,
+    1.5,
+    -0.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    46,
+    6
+   ]
+  }
+ ]
+}

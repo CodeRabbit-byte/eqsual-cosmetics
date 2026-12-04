@@ -1,5 +1,6 @@
 {
  "name": "Pumpkin Head",
+ "slot": "head",
  "category": "seasonal",
  "order": 7,
  "og": true,
@@ -11,6 +12,7 @@
   "autumn"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

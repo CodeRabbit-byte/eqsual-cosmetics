@@ -43,7 +43,7 @@ public final class CosmeticReloadListener implements SimpleSynchronousResourceRe
             try (BufferedReader reader = entry.getValue().getReader()) {
                 JsonObject json = JsonParser.parseReader(reader).getAsJsonObject();
                 CosmeticDefinition def = CosmeticDefinition.fromJson(id, json);
-                loaded.add(new Cosmetic(def, CosmeticModelBuilder.build(def)));
+                loaded.add(CosmeticModelBuilder.build(def));
             } catch (Exception e) {
                 EqsualCosmetics.LOGGER.error("Skipping cosmetic {}: {}", file, e.toString());
             }

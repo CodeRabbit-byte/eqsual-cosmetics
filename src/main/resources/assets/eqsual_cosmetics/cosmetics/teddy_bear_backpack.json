@@ -1,0 +1,244 @@
+{
+ "name": "Teddy Bear Backpack",
+ "slot": "back",
+ "category": "backpacks",
+ "order": 35,
+ "og": false,
+ "tags": [
+  "teddy",
+  "bear",
+  "plush",
+  "backpack",
+  "cute",
+  "brown"
+ ],
+ "fullbright": false,
+ "motion": "bounce",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "torso",
+   "origin": [
+    -3,
+    2,
+    2.5
+   ],
+   "size": [
+    6,
+    6,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "head",
+   "origin": [
+    -2.5,
+    -1.5,
+    2.5
+   ],
+   "size": [
+    5,
+    4,
+    3
+   ],
+   "uv": [
+    26,
+    0
+   ]
+  },
+  {
+   "name": "ear_l",
+   "origin": [
+    2,
+    -2.5,
+    3
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    50,
+    9
+   ]
+  },
+  {
+   "name": "ear_r",
+   "origin": [
+    -4,
+    -2.5,
+    3
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    56,
+    9
+   ]
+  },
+  {
+   "name": "arm_l",
+   "origin": [
+    3,
+    2.5,
+    3
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    14,
+    9
+   ]
+  },
+  {
+   "name": "arm_r",
+   "origin": [
+    -5,
+    2.5,
+    3
+   ],
+   "size": [
+    2,
+    4,
+    2
+   ],
+   "uv": [
+    22,
+    9
+   ]
+  },
+  {
+   "name": "leg_l",
+   "origin": [
+    1,
+    8,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    30,
+    9
+   ]
+  },
+  {
+   "name": "leg_r",
+   "origin": [
+    -3,
+    8,
+    3.5
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    40,
+    9
+   ]
+  },
+  {
+   "name": "bowtie",
+   "origin": [
+    -1.5,
+    1.5,
+    5.5
+   ],
+   "size": [
+    3,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    16
+   ]
+  },
+  {
+   "name": "strap_fl",
+   "origin": [
+    2,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    18,
+    0
+   ]
+  },
+  {
+   "name": "strap_tl",
+   "origin": [
+    2,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    1,
+    6
+   ],
+   "uv": [
+    42,
+    0
+   ]
+  },
+  {
+   "name": "strap_fr",
+   "origin": [
+    -3,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ]
+  },
+  {
+   "name": "strap_tr",
+   "origin": [
+    -3,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    1,
+    6
+   ],
+   "uv": [
+    0,
+    9
+   ]
+  }
+ ]
+}

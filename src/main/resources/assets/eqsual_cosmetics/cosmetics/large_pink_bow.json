@@ -1,0 +1,148 @@
+{
+ "name": "Large Pink Bow",
+ "slot": "head",
+ "category": "accessories",
+ "order": 23,
+ "og": false,
+ "tags": [
+  "bow",
+  "pink",
+  "ribbon",
+  "big",
+  "cute",
+  "hair"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "knot",
+   "origin": [
+    -1.5,
+    -12,
+    3
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    40,
+    0
+   ]
+  },
+  {
+   "name": "loop",
+   "origin": [
+    -6.5,
+    -14.5,
+    3.5
+   ],
+   "size": [
+    5,
+    5,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "pivot": [
+    -1.5,
+    -10.5,
+    4.5
+   ],
+   "rotation": [
+    0,
+    0,
+    -10
+   ]
+  },
+  {
+   "name": "tail",
+   "origin": [
+    -2.5,
+    -9.5,
+    5.2
+   ],
+   "size": [
+    2,
+    6,
+    1
+   ],
+   "uv": [
+    14,
+    0
+   ],
+   "pivot": [
+    -1.5,
+    -9.5,
+    5.5
+   ],
+   "rotation": [
+    6,
+    0,
+    12
+   ]
+  },
+  {
+   "name": "loop_r",
+   "origin": [
+    1.5,
+    -14.5,
+    3.5
+   ],
+   "size": [
+    5,
+    5,
+    2
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "pivot": [
+    1.5,
+    -10.5,
+    4.5
+   ],
+   "rotation": [
+    0,
+    0,
+    10
+   ]
+  },
+  {
+   "name": "tail_r",
+   "origin": [
+    0.5,
+    -9.5,
+    5.2
+   ],
+   "size": [
+    2,
+    6,
+    1
+   ],
+   "uv": [
+    34,
+    0
+   ],
+   "pivot": [
+    1.5,
+    -9.5,
+    5.5
+   ],
+   "rotation": [
+    6,
+    0,
+    -12
+   ]
+  }
+ ]
+}

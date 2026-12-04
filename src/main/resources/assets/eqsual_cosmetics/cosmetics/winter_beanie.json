@@ -1,5 +1,6 @@
 {
  "name": "Winter Beanie",
+ "slot": "head",
  "category": "hats",
  "order": 15,
  "og": true,
@@ -12,6 +13,7 @@
   "cozy"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

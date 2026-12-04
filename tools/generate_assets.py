@@ -46,9 +46,9 @@ def P(name, o, s, color, **kw):
     return d
 
 
-def cos(cid, name, category, order, parts, og=False, tags=(), fullbright=False):
+def cos(cid, name, category, order, parts, og=False, tags=(), fullbright=False, slot="head", motion="none"):
     COSMETICS.append(dict(id=cid, name=name, category=category, order=order, parts=parts,
-                          og=og, tags=list(tags), fullbright=fullbright))
+                          og=og, tags=list(tags), fullbright=fullbright, slot=slot, motion=motion))
 
 
 def mirror(parts):
@@ -66,6 +66,11 @@ def mirror(parts):
             rx, ry, rz = p["rot"]
             q["rot"] = (rx, -ry, -rz)
         q["name"] = p["name"] + "_r"
+        if p.get("parent"):
+            q["parent"] = p["parent"] + "_r"
+        a = p.get("anim")
+        if a and a.get("type") == "rot" and a.get("axis") in ("y", "z"):
+            q["anim"] = dict(a, amp=-a["amp"])
         out.append(q)
     return out
 
@@ -90,20 +95,31 @@ def spikes(prefix, color, base_top, hc, hm, pearl=None, pattern=None, c2=None):
 
 # ----------------------------------------------------------------------------- patterns
 # A pattern receives (face, x, y, w, h, part) and returns an RGB tuple, None (use base) or "hole".
+BAG_HOLES = {(2, 7), (3, 7), (1, 8), (2, 8), (3, 8), (2, 9), (3, 9),
+             (6, 7), (7, 7), (6, 8), (7, 8), (8, 8), (6, 9), (7, 9)}
+BAG_MOUTH = {(1, 10), (8, 10), (2, 11), (3, 11), (4, 11), (5, 11), (6, 11), (7, 11)}
+
+
 def pat_cardboard(face, x, y, w, h, p):
+    """Crumpled brown paper bag: ragged eye holes, marker smile, creases, dirty hem."""
     base = hx(p["color"])
     if face == "front":
-        holes = {(2, 7), (3, 7), (2, 8), (3, 8), (6, 7), (7, 7), (6, 8), (7, 8)}
-        if (x, y) in holes:
+        if (x, y) in BAG_HOLES:
             return "hole"
-        if any(((x + dx, y + dy) in holes) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
-            return shade(base, 0.55)
+        if (x, y) in BAG_MOUTH:
+            return (28, 20, 14)
+        if any(((x + dx, y + dy) in BAG_HOLES) for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+            return shade(base, 0.5)
+    if (x * 2 + y) % 9 == 0:
+        return shade(base, 0.84)
     if face == "back" and x == w // 2:
-        return shade(base, 0.86)
-    if y % 3 == 0:
-        return shade(base, 0.93)
+        return shade(base, 0.82)
+    if y == h - 1:
+        return shade(base, 0.8)
+    if y % 4 == 0:
+        return shade(base, 0.95)
     if (x * 7 + y * 3) % 11 == 0:
-        return shade(base, 1.07)
+        return shade(base, 1.08)
     return None
 
 
@@ -495,23 +511,41 @@ cos("cat_ears", "Cat Ears", "animal", 17, [
     *_cat, *mirror(_cat),
 ], tags=["cat", "kitty", "neko", "cute", "animal"])
 
-# 18. Cardboard Bag Mask
+# 18. Cardboard Bag Mask (GTA-style crumpled paper bag)
 cos("cardboard_bag_mask", "Cardboard Bag Mask", "masks", 18, [
-    P("bag", (-5, -11, -5), (10, 12, 10), "#b98b55", pattern="cardboard", noise=0.05),
-    P("fold1", (-4, -13, -4), (8, 2, 8), "#a87c48", noise=0.07),
-    P("fold2", (-3, -14, -3), (6, 1, 6), "#9a6f3d", noise=0.07),
-], tags=["bag", "paper", "box", "mask", "anonymous", "cardboard"])
+    P("bag", (-5, -11.5, -5), (10, 12, 10), "#b8864e", pattern="cardboard", noise=0.06),
+    P("lip", (-5, -12.5, -5), (10, 1, 10), "#a37540", noise=0.08),
+    P("neck", (-4, -13.5, -4), (8, 2, 8), "#a97a44", noise=0.08),
+    P("c1", (-3, -15.5, -3), (6, 2, 6), "#a37540", noise=0.08, pivot=(0, -13.5, 0), rot=(0, 0, 8)),
+    P("c2", (-2, -17, -2), (4, 2, 4), "#9c6e3b", noise=0.08, pivot=(0, -15.5, 0), rot=(0, 0, -12)),
+    P("c3", (-1, -18.5, -1), (2, 2, 2), "#946737", noise=0.08, pivot=(0, -17, 0), rot=(0, 0, 25)),
+    P("flapA", (2, -16, -1), (3, 1, 2), "#b8864e", noise=0.08, pivot=(2, -15.5, 0), rot=(0, 0, -25)),
+    P("flapB", (-5, -15.5, -1), (3, 1, 2), "#b8864e", noise=0.08, pivot=(-2, -15, 0), rot=(0, 0, 25)),
+], tags=["bag", "paper", "box", "mask", "anonymous", "cardboard", "gta", "heist"])
+
+
+# ----------------------------------------------------------------------------- expansion pack
+import sys
+sys.path.insert(0, HERE)
+import cosmetics_v2  # noqa: E402
+
+cosmetics_v2.register(globals())
 
 
 # ----------------------------------------------------------------------------- packing
+def is_empty(p):
+    return p.get("empty", False)
+
+
 def footprint(p):
     w, h, d = p["s"]
     return 2 * d + 2 * w, d + h
 
 
 def pack(parts):
+    solid = [i for i, p in enumerate(parts) if not is_empty(p)]
     for size in (64, 128, 256):
-        order = sorted(range(len(parts)), key=lambda i: -footprint(parts[i])[1])
+        order = sorted(solid, key=lambda i: -footprint(parts[i])[1])
         x = y = row_h = 0
         placed = {}
         ok = True
@@ -543,10 +577,15 @@ def face_rects(u, v, w, h, d):
 def paint(cosmetic, size):
     img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     for idx, p in enumerate(cosmetic["parts"]):
+        if is_empty(p):
+            continue
         base = hx(p["color"])
         rng = random.Random(f'{cosmetic["id"]}:{idx}')
         noise = p.get("noise", 0.07)
-        pat = PATTERNS.get(p.get("pattern"))
+        pat = p.get("pattern")
+        if isinstance(pat, str):
+            pat = PATTERNS.get(pat)
+        flat = p.get("flat", False)
         w, h, d = p["s"]
         u, v = p["uv"]
         for face, (fx, fy, fw, fh) in face_rects(u, v, w, h, d).items():
@@ -558,7 +597,13 @@ def paint(cosmetic, size):
                         if r == "hole":
                             img.putpixel((fx + x, fy + y), (0, 0, 0, 0))
                             continue
+                        if isinstance(r, tuple) and len(r) == 4:      # exact RGBA
+                            img.putpixel((fx + x, fy + y), r)
+                            continue
                         if r is not None:
+                            if flat:
+                                img.putpixel((fx + x, fy + y), tuple(r) + (255,))
+                                continue
                             col = r
                     f = FACE_LIGHT[face]
                     if fw >= 3 and fh >= 3:
@@ -572,64 +617,116 @@ def paint(cosmetic, size):
 
 
 # ----------------------------------------------------------------------------- icons
+def icon_frames(parts):
+    """2D (x, y, accumulated z-rotation, z) frame for every part, ignoring animation except orbit start."""
+    byname = {p["name"]: p for p in parts}
+    cache = {}
+
+    def frame(p):
+        n = p["name"]
+        if n in cache:
+            return cache[n]
+        rz = p.get("rot", (0, 0, 0))[2]
+        pv = p.get("pivot", (0, 0, 0))
+        if p.get("parent"):
+            px_, py_, prz, pz_ = frame(byname[p["parent"]])
+            a = math.radians(prz)
+            f = [px_ + pv[0] * math.cos(a) - pv[1] * math.sin(a),
+                 py_ + pv[0] * math.sin(a) + pv[1] * math.cos(a), prz + rz, pz_ + pv[2]]
+        else:
+            f = [pv[0], pv[1], rz, pv[2]]
+        an = p.get("anim")
+        if an and an.get("type") == "orbit":
+            f[0] += an["radius"] * math.cos(an["phase"])
+            f[3] += an["radius"] * math.sin(an["phase"])
+        cache[n] = tuple(f)
+        return cache[n]
+
+    return frame
+
+
 def render_icon(cosmetic, tex):
-    S = 4  # supersample: 4 px per model unit
+    S = 4
     parts = cosmetic["parts"]
-    xs, ys = [-4.5, 4.5], [-8.5, 0.5]
+    slot = cosmetic["slot"]
+    view_back = slot in ("back", "cape")
+    frame = icon_frames(parts)
+    ops = []
     for p in parts:
-        ox, oy, _ = p["o"]
-        w, h, _ = p["s"]
-        pad = 3 if "rot" in p else 0
-        xs += [ox - pad, ox + w + pad]
-        ys += [oy - pad, oy + h + pad]
-    minx, maxx, miny, maxy = min(xs) - 1, max(xs) + 1, min(ys) - 1, max(ys) + 1
-    canvas = Image.new("RGBA", (int((maxx - minx) * S), int((maxy - miny) * S)), (0, 0, 0, 0))
+        if is_empty(p):
+            continue
+        fx, fy, frz, fz = frame(p)
+        w, h, d = p["s"]
+        ox, oy, oz = p["o"]
+        if not p.get("parent"):
+            pv = p.get("pivot", (0, 0, 0))
+            ox, oy, oz = ox - pv[0], oy - pv[1], oz - pv[2]
+        infl = p.get("inflate", 0)
+        a = math.radians(frz)
+        corners = []
+        for (cx, cy) in ((ox - infl, oy - infl), (ox + w + infl, oy - infl),
+                         (ox + w + infl, oy + h + infl), (ox - infl, oy + h + infl)):
+            corners.append((fx + cx * math.cos(a) - cy * math.sin(a), fy + cx * math.sin(a) + cy * math.cos(a)))
+        ops.append(dict(p=p, corners=corners, z=fz + oz + d / 2, rot=abs(frz) > 0.01,
+                        local=(ox, oy, w, h, infl, fx, fy)))
+
+    # silhouette so the item reads as "worn"
+    if slot == "head":
+        sil = [(-4, -8, 4, 0)]
+    else:
+        sil = [(-4, -8, 4, 0), (-4, 0, 4, 12), (-8, 0, -4, 12), (4, 0, 8, 12), (-4, 12, 0, 24), (0, 12, 4, 24)]
+    xs = [c[0] for o in ops for c in o["corners"]]
+    ys = [c[1] for o in ops for c in o["corners"]]
+    if slot == "head":
+        xs += [-4, 4]
+        ys += [-8, 0]
+    minx, maxx, miny, maxy = min(xs) - 2, max(xs) + 2, min(ys) - 2, max(ys) + 2
+    if maxx - minx < 14:      # keep tiny items from being blown up out of context
+        mid = (minx + maxx) / 2
+        minx, maxx = mid - 7, mid + 7
+    if maxy - miny < 14:
+        mid = (miny + maxy) / 2
+        miny, maxy = mid - 7, mid + 7
+    canvas = Image.new("RGBA", (max(1, int((maxx - minx) * S)), max(1, int((maxy - miny) * S))), (0, 0, 0, 0))
     dr = ImageDraw.Draw(canvas)
 
     def px(x, y):
         return ((x - minx) * S, (y - miny) * S)
 
-    # muted head silhouette so the item reads as "worn"
-    x0, y0 = px(-4, -8)
-    x1, y1 = px(4, 0)
-    dr.rectangle([x0, y0, x1 - 1, y1 - 1], fill=(72, 78, 102, 255))
-    for ex in (-3, 1):
-        a, b = px(ex, -4)
-        c, d = px(ex + 2, -2)
-        dr.rectangle([a, b, c - 1, d - 1], fill=(40, 44, 62, 255))
+    for k, (a, b, c, d_) in enumerate(sil):
+        x0, y0 = px(a, b)
+        x1, y1 = px(c, d_)
+        dr.rectangle([x0, y0, x1 - 1, y1 - 1], fill=(72, 78, 102, 255) if k == 0 or True else None)
+    if not view_back:
+        for ex in (-3, 1):
+            a, b = px(ex, -4)
+            c, d_ = px(ex + 2, -2)
+            dr.rectangle([a, b, c - 1, d_ - 1], fill=(40, 44, 62, 255))
 
-    for p in sorted(parts, key=lambda q: -(q["o"][2] + q["s"][2] / 2)):
+    face = "back" if view_back else "front"
+    ops.sort(key=lambda o: o["z"], reverse=not view_back)
+    for o in ops:
+        p = o["p"]
         w, h, d = p["s"]
-        ox, oy, _ = p["o"]
-        infl = p.get("inflate", 0)
-        fx, fy, fw, fh = face_rects(p["uv"][0], p["uv"][1], w, h, d)["front"]
-        rz = p.get("rot", (0, 0, 0))[2]
-        if rz == 0:
+        fxr, fyr, fw, fh = face_rects(p["uv"][0], p["uv"][1], w, h, d)[face]
+        ox, oy, lw, lh, infl, fx, fy = o["local"]
+        if not o["rot"]:
             for yy in range(fh):
                 for xx in range(fw):
-                    c = tex.getpixel((fx + xx, fy + yy))
+                    c = tex.getpixel((fxr + xx, fyr + yy))
                     if c[3] == 0:
                         continue
-                    ax, ay = px(ox - infl + xx * (w + 2 * infl) / fw, oy - infl + yy * (h + 2 * infl) / fh)
-                    dr.rectangle([ax, ay, ax + (w + 2 * infl) / fw * S - 1, ay + (h + 2 * infl) / fh * S - 1], fill=c)
+                    ax, ay = px(fx + ox - infl + xx * (lw + 2 * infl) / fw, fy + oy - infl + yy * (lh + 2 * infl) / fh)
+                    dr.rectangle([ax, ay, ax + (lw + 2 * infl) / fw * S - 1, ay + (lh + 2 * infl) / fh * S - 1], fill=c)
         else:
-            pv = p.get("pivot", (0, 0, 0))
-            cx_, cy_ = pv[0], pv[1]
-            a = math.radians(rz)
-            pts = []
-            for (cx, cy) in ((ox, oy), (ox + w, oy), (ox + w, oy + h), (ox, oy + h)):
-                rx = cx - cx_
-                ry = cy - cy_
-                pts.append(px(cx_ + rx * math.cos(a) - ry * math.sin(a),
-                              cy_ + rx * math.sin(a) + ry * math.cos(a)))
-            cols = [tex.getpixel((fx + i, fy + j)) for i in range(fw) for j in range(fh)]
+            cols = [tex.getpixel((fxr + i, fyr + j)) for i in range(fw) for j in range(fh)]
             cols = [c for c in cols if c[3]]
+            if not cols:
+                continue
             avg = tuple(sum(c[k] for c in cols) // len(cols) for k in range(3)) + (255,)
-            dr.polygon(pts, fill=avg)
+            dr.polygon([px(*c) for c in o["corners"]], fill=avg)
 
-    bbox = canvas.getbbox()
-    canvas = canvas.crop(bbox)
-    scale = min(28 / canvas.width, 28 / canvas.height)
+    scale = min(30 / canvas.width, 30 / canvas.height)
     canvas = canvas.resize((max(1, round(canvas.width * scale)), max(1, round(canvas.height * scale))), Image.NEAREST)
     icon = Image.new("RGBA", (32, 32), (0, 0, 0, 0))
     icon.paste(canvas, ((32 - canvas.width) // 2, (32 - canvas.height) // 2), canvas)
@@ -664,7 +761,8 @@ def main():
     for sub in ("cosmetics", "textures/cosmetic", "textures/icon"):
         os.makedirs(os.path.join(RES, sub), exist_ok=True)
     icons = {}
-    for c in sorted(COSMETICS, key=lambda c: c["order"]):
+    ordered = sorted(COSMETICS, key=lambda c: c["order"])
+    for c in ordered:
         size = pack(c["parts"])
         tex = paint(c, size)
         tex.save(os.path.join(RES, "textures", "cosmetic", c["id"] + ".png"))
@@ -674,32 +772,41 @@ def main():
 
         parts_json = []
         for p in c["parts"]:
-            e = {"name": p["name"], "origin": list(p["o"]), "size": list(p["s"]), "uv": list(p["uv"])}
+            e = {"name": p["name"]}
+            if p.get("parent"):
+                e["parent"] = p["parent"]
+            if is_empty(p):
+                e["empty"] = True
+            else:
+                e.update({"origin": list(p["o"]), "size": list(p["s"]), "uv": list(p["uv"])})
             if p.get("inflate"):
                 e["inflate"] = p["inflate"]
             if "pivot" in p:
                 e["pivot"] = list(p["pivot"])
             if "rot" in p:
                 e["rotation"] = list(p["rot"])
+            if p.get("anim"):
+                e["anim"] = p["anim"]
             parts_json.append(e)
         doc = {
-            "name": c["name"], "category": c["category"], "order": c["order"], "og": c["og"],
-            "tags": c["tags"], "fullbright": c["fullbright"], "texture_size": [size, size],
-            "parts": parts_json,
+            "name": c["name"], "slot": c["slot"], "category": c["category"], "order": c["order"], "og": c["og"],
+            "tags": c["tags"], "fullbright": c["fullbright"], "motion": c["motion"],
+            "texture_size": [size, size], "parts": parts_json,
         }
         with open(os.path.join(RES, "cosmetics", c["id"] + ".json"), "w") as f:
             json.dump(doc, f, indent=1)
-        print(f'{c["order"]:>2} {c["id"]:<20} {len(c["parts"]):>2} parts  tex {size}')
+        print(f'{c["order"]:>2} {c["id"]:<24} {c["slot"]:<9} {len([q for q in c["parts"] if not is_empty(q)]):>3} boxes  tex {size}')
 
     make_mod_icon(icons).save(os.path.join(RES, "icon.png"))
 
-    # contact sheet for quick review (not shipped in the jar)
     docs = os.path.normpath(os.path.join(HERE, "..", "docs"))
     os.makedirs(docs, exist_ok=True)
-    sheet = Image.new("RGBA", (6 * 100, 3 * 100), (16, 16, 26, 255))
-    for i, c in enumerate(sorted(COSMETICS, key=lambda c: c["order"])):
-        ic = icons[c["id"]].resize((96, 96), Image.NEAREST)
-        sheet.paste(ic, ((i % 6) * 100 + 2, (i // 6) * 100 + 2), ic)
+    cols = 10
+    rows = (len(ordered) + cols - 1) // cols
+    sheet = Image.new("RGBA", (cols * 80, rows * 80), (16, 16, 26, 255))
+    for i, c in enumerate(ordered):
+        ic = icons[c["id"]].resize((76, 76), Image.NEAREST)
+        sheet.paste(ic, ((i % cols) * 80 + 2, (i // cols) * 80 + 2), ic)
     sheet.save(os.path.join(docs, "cosmetics_overview.png"))
 
 

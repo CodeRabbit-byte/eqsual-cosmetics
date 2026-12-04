@@ -1,0 +1,533 @@
+{
+ "name": "Angel Halo",
+ "slot": "head",
+ "category": "fantasy",
+ "order": 27,
+ "og": false,
+ "tags": [
+  "angel",
+  "holy",
+  "heaven",
+  "glow",
+  "wings",
+  "sparkle"
+ ],
+ "fullbright": true,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "r1f",
+   "origin": [
+    -3.5,
+    -13.5,
+    -3.5
+   ],
+   "size": [
+    7,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    6
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r1b",
+   "origin": [
+    -3.5,
+    -13.5,
+    2.5
+   ],
+   "size": [
+    7,
+    1,
+    1
+   ],
+   "uv": [
+    40,
+    6
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r1l",
+   "origin": [
+    -3.5,
+    -13.5,
+    -2.5
+   ],
+   "size": [
+    1,
+    1,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r1r",
+   "origin": [
+    2.5,
+    -13.5,
+    -2.5
+   ],
+   "size": [
+    1,
+    1,
+    5
+   ],
+   "uv": [
+    12,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r2f",
+   "origin": [
+    -2.5,
+    -14.5,
+    -2.5
+   ],
+   "size": [
+    5,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    9
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r2b",
+   "origin": [
+    -2.5,
+    -14.5,
+    1.5
+   ],
+   "size": [
+    5,
+    1,
+    1
+   ],
+   "uv": [
+    12,
+    9
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r2l",
+   "origin": [
+    -2.5,
+    -14.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "r2r",
+   "origin": [
+    1.5,
+    -14.5,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    3
+   ],
+   "uv": [
+    32,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wing_r1",
+   "origin": [
+    4,
+    -14,
+    -1
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wing_r2",
+   "origin": [
+    4,
+    -13,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    50,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wing_r3",
+   "origin": [
+    6,
+    -15,
+    -1
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    58,
+    0
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wing_l1",
+   "origin": [
+    -7,
+    -14,
+    -1
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    6
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wing_l2",
+   "origin": [
+    -6,
+    -13,
+    -1
+   ],
+   "size": [
+    2,
+    1,
+    2
+   ],
+   "uv": [
+    10,
+    6
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wing_l3",
+   "origin": [
+    -7,
+    -15,
+    -1
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    18,
+    6
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 0.7,
+    "speed": 0.12,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "sp1",
+   "origin": [
+    4.5,
+    -17,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    9
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 1.4,
+    "speed": 0.2,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "sp2",
+   "origin": [
+    -5,
+    -16.5,
+    -1
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    28,
+    9
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 1.4,
+    "speed": 0.2,
+    "phase": 2.1,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "sp3",
+   "origin": [
+    0,
+    -18,
+    -3
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    9
+   ],
+   "anim": {
+    "type": "bob",
+    "axis": "y",
+    "amp": 1.4,
+    "speed": 0.2,
+    "phase": 4.2,
+    "offset": 0.0,
+    "walk": 0.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  }
+ ]
+}

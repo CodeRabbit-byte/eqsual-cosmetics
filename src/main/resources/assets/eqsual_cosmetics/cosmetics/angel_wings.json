@@ -1,0 +1,427 @@
+{
+ "name": "Angel Wings",
+ "slot": "back",
+ "category": "wings",
+ "order": 32,
+ "og": false,
+ "tags": [
+  "angel",
+  "wings",
+  "white",
+  "feather",
+  "heaven",
+  "holy"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "wl",
+   "empty": true,
+   "pivot": [
+    2,
+    3,
+    2.8
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "z",
+    "amp": 14,
+    "speed": 0.2,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 1.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wl_fluff",
+   "parent": "wl",
+   "origin": [
+    0,
+    -1,
+    -0.5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "wl_0_10",
+   "parent": "wl",
+   "origin": [
+    10.0,
+    -5,
+    0.0
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "wl_1_8",
+   "parent": "wl",
+   "origin": [
+    8.0,
+    -4,
+    0.0
+   ],
+   "size": [
+    4,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ]
+  },
+  {
+   "name": "wl_2_4",
+   "parent": "wl",
+   "origin": [
+    4.0,
+    -3,
+    0.0
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ]
+  },
+  {
+   "name": "wl_3_2",
+   "parent": "wl",
+   "origin": [
+    2.0,
+    -2,
+    0.0
+   ],
+   "size": [
+    10,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "wl_4_0",
+   "parent": "wl",
+   "origin": [
+    0.0,
+    -1,
+    0.0
+   ],
+   "size": [
+    12,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    4
+   ]
+  },
+  {
+   "name": "wl_5_0",
+   "parent": "wl",
+   "origin": [
+    0.0,
+    0,
+    0.0
+   ],
+   "size": [
+    10,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    6
+   ]
+  },
+  {
+   "name": "wl_6_0",
+   "parent": "wl",
+   "origin": [
+    0.0,
+    1,
+    0.0
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    22,
+    6
+   ]
+  },
+  {
+   "name": "wl_7_1",
+   "parent": "wl",
+   "origin": [
+    1.0,
+    2,
+    0.0
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    40,
+    6
+   ]
+  },
+  {
+   "name": "wl_8_2",
+   "parent": "wl",
+   "origin": [
+    2.0,
+    3,
+    0.0
+   ],
+   "size": [
+    4,
+    1,
+    1
+   ],
+   "uv": [
+    54,
+    6
+   ]
+  },
+  {
+   "name": "wr",
+   "empty": true,
+   "pivot": [
+    -2,
+    3,
+    2.8
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "z",
+    "amp": -14,
+    "speed": 0.2,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 1.0,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "wr_fluff",
+   "parent": "wr",
+   "origin": [
+    -2,
+    -1,
+    -0.5
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    8,
+    0
+   ]
+  },
+  {
+   "name": "wr_0_10",
+   "parent": "wr",
+   "origin": [
+    -12.0,
+    -5,
+    0.0
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    8
+   ]
+  },
+  {
+   "name": "wr_1_8",
+   "parent": "wr",
+   "origin": [
+    -12.0,
+    -4,
+    0.0
+   ],
+   "size": [
+    4,
+    1,
+    1
+   ],
+   "uv": [
+    6,
+    8
+   ]
+  },
+  {
+   "name": "wr_2_4",
+   "parent": "wr",
+   "origin": [
+    -12.0,
+    -3,
+    0.0
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    16,
+    8
+   ]
+  },
+  {
+   "name": "wr_3_2",
+   "parent": "wr",
+   "origin": [
+    -12.0,
+    -2,
+    0.0
+   ],
+   "size": [
+    10,
+    1,
+    1
+   ],
+   "uv": [
+    34,
+    8
+   ]
+  },
+  {
+   "name": "wr_4_0",
+   "parent": "wr",
+   "origin": [
+    -12.0,
+    -1,
+    0.0
+   ],
+   "size": [
+    12,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "wr_5_0",
+   "parent": "wr",
+   "origin": [
+    -10.0,
+    0,
+    0.0
+   ],
+   "size": [
+    10,
+    1,
+    1
+   ],
+   "uv": [
+    26,
+    10
+   ]
+  },
+  {
+   "name": "wr_6_0",
+   "parent": "wr",
+   "origin": [
+    -8.0,
+    1,
+    0.0
+   ],
+   "size": [
+    8,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    12
+   ]
+  },
+  {
+   "name": "wr_7_1",
+   "parent": "wr",
+   "origin": [
+    -7.0,
+    2,
+    0.0
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    18,
+    12
+   ]
+  },
+  {
+   "name": "wr_8_2",
+   "parent": "wr",
+   "origin": [
+    -6.0,
+    3,
+    0.0
+   ],
+   "size": [
+    4,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    12
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "name": "Blue Stars Cape",
+ "slot": "cape",
+ "category": "cute",
+ "order": 48,
+ "og": false,
+ "tags": [
+  "blue",
+  "stars",
+  "night",
+  "sparkle",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

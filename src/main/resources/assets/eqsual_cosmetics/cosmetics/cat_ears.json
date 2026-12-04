@@ -1,5 +1,6 @@
 {
  "name": "Cat Ears",
+ "slot": "head",
  "category": "animal",
  "order": 17,
  "og": false,
@@ -11,6 +12,7 @@
   "animal"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

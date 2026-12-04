@@ -2,26 +2,33 @@ package com.eqsual.cosmetics.cosmetic;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
+import org.jetbrains.annotations.Nullable;
 
 /**
- * One textured box of a cosmetic. Coordinates are head-model units (1 unit = 1/16 block),
- * relative to the head pivot, Y pointing down. Rotation is in degrees around {@code pivot}.
+ * One part of a cosmetic: a textured box, or an empty pivot that only carries animation/children.
+ * Root parts use absolute coordinates for origin and pivot. Parts with a {@code parent} use a pivot
+ * relative to the parent's pivot and an origin relative to their own pivot, so they inherit the
+ * parent's rotation and animation. Rotation is in degrees. Units are 1/16 block.
  */
-public record PartSpec(String name, float ox, float oy, float oz, float w, float h, float d,
+public record PartSpec(String name, @Nullable String parent, boolean empty,
+                       float ox, float oy, float oz, float w, float h, float d,
                        int u, int v, float inflate,
-                       float px, float py, float pz, float rx, float ry, float rz) {
+                       float px, float py, float pz, float rx, float ry, float rz,
+                       @Nullable AnimSpec anim) {
 
     public static PartSpec fromJson(JsonObject o, int index) {
-        float[] origin = vec(o, "origin", null);
-        float[] size = vec(o, "size", null);
+        boolean empty = o.has("empty") && o.get("empty").getAsBoolean();
+        float[] origin = empty ? new float[]{0, 0, 0} : vec(o, "origin", null);
+        float[] size = empty ? new float[]{0, 0, 0} : vec(o, "size", null);
         float[] uv = vec(o, "uv", new float[]{0, 0});
         float[] pivot = vec(o, "pivot", new float[]{0, 0, 0});
         float[] rot = vec(o, "rotation", new float[]{0, 0, 0});
         String name = o.has("name") ? o.get("name").getAsString() : "part" + index;
+        String parent = o.has("parent") ? o.get("parent").getAsString() : null;
         float inflate = o.has("inflate") ? o.get("inflate").getAsFloat() : 0f;
-        return new PartSpec(name, origin[0], origin[1], origin[2], size[0], size[1], size[2],
-                (int) uv[0], (int) uv[1], inflate,
-                pivot[0], pivot[1], pivot[2], rot[0], rot[1], rot[2]);
+        AnimSpec anim = o.has("anim") ? AnimSpec.fromJson(o.getAsJsonObject("anim")) : null;
+        return new PartSpec(name, parent, empty, origin[0], origin[1], origin[2], size[0], size[1], size[2],
+                (int) uv[0], (int) uv[1], inflate, pivot[0], pivot[1], pivot[2], rot[0], rot[1], rot[2], anim);
     }
 
     private static float[] vec(JsonObject o, String key, float[] fallback) {

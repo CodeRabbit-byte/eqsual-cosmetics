@@ -1,0 +1,40 @@
+{
+ "name": "Golden Retriever Cape",
+ "slot": "cape",
+ "category": "dogs",
+ "order": 57,
+ "og": false,
+ "tags": [
+  "golden",
+  "retriever",
+  "dog",
+  "puppy",
+  "ball",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

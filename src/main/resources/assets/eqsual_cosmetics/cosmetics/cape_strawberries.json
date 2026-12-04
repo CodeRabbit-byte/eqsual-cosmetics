@@ -1,0 +1,40 @@
+{
+ "name": "Strawberry Cape",
+ "slot": "cape",
+ "category": "cute",
+ "order": 50,
+ "og": false,
+ "tags": [
+  "strawberry",
+  "fruit",
+  "red",
+  "sweet",
+  "cute",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

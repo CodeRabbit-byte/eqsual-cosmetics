@@ -3,7 +3,7 @@
   "id": "eqsual_cosmetics",
   "version": "${version}",
   "name": "eqsual Cosmetics",
-  "description": "Wear custom 3D cosmetics on your Minecraft character. 18 hand-built accessories, a polished selection menu with live 3D preview, and a data-driven system for adding more.",
+  "description": "Wear custom 3D cosmetics on your Minecraft character. 60 hand-built accessories across head, back, floating, shoulder and cape slots, with animations, themes, a live 3D preview menu and a data-driven system for adding more.",
   "authors": ["eqsual"],
   "license": "All-Rights-Reserved",
   "icon": "assets/eqsual_cosmetics/icon.png",

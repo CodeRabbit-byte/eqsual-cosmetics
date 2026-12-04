@@ -1,0 +1,268 @@
+{
+ "name": "Cat Tail",
+ "slot": "back",
+ "category": "animal",
+ "order": 31,
+ "og": false,
+ "tags": [
+  "cat",
+  "tail",
+  "kitty",
+  "black",
+  "animal",
+  "fluffy"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "t0",
+   "origin": [
+    -1,
+    9.5,
+    2.5
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "pivot": [
+    0,
+    10.5,
+    2.5
+   ],
+   "rotation": [
+    18,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 9,
+    "speed": 0.13,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.5,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "t1",
+   "parent": "t0",
+   "origin": [
+    -1.0,
+    -1.0,
+    0
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    10,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    3
+   ],
+   "rotation": [
+    22,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 9,
+    "speed": 0.13,
+    "phase": 0.6,
+    "offset": 0.0,
+    "walk": 0.5,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "t2",
+   "parent": "t1",
+   "origin": [
+    -1.0,
+    -1.0,
+    0
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    20,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    3
+   ],
+   "rotation": [
+    22,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 9,
+    "speed": 0.13,
+    "phase": 1.2,
+    "offset": 0.0,
+    "walk": 0.5,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "t3",
+   "parent": "t2",
+   "origin": [
+    -1.0,
+    -1.0,
+    0
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    3
+   ],
+   "rotation": [
+    22,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 9,
+    "speed": 0.13,
+    "phase": 1.7999999999999998,
+    "offset": 0.0,
+    "walk": 0.5,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "t4",
+   "parent": "t3",
+   "origin": [
+    -1.0,
+    -1.0,
+    0
+   ],
+   "size": [
+    2,
+    2,
+    3
+   ],
+   "uv": [
+    40,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    3
+   ],
+   "rotation": [
+    22,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 9,
+    "speed": 0.13,
+    "phase": 2.4,
+    "offset": 0.0,
+    "walk": 0.5,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "t5",
+   "parent": "t4",
+   "origin": [
+    -1.0,
+    -1.0,
+    0
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    50,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    3
+   ],
+   "rotation": [
+    15,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 9,
+    "speed": 0.13,
+    "phase": 3.0,
+    "offset": 0.0,
+    "walk": 0.5,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  }
+ ]
+}

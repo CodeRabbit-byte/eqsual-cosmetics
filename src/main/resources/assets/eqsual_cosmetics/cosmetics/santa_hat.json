@@ -1,5 +1,6 @@
 {
  "name": "Santa Hat",
+ "slot": "head",
  "category": "seasonal",
  "order": 1,
  "og": true,
@@ -10,6 +11,7 @@
   "holiday"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

@@ -1,0 +1,209 @@
+{
+ "name": "Small Backpack",
+ "slot": "back",
+ "category": "backpacks",
+ "order": 34,
+ "og": false,
+ "tags": [
+  "backpack",
+  "bag",
+  "school",
+  "teal",
+  "travel"
+ ],
+ "fullbright": false,
+ "motion": "bounce",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "main",
+   "origin": [
+    -4,
+    1,
+    2.5
+   ],
+   "size": [
+    8,
+    9,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "flap",
+   "origin": [
+    -4,
+    0.5,
+    2.5
+   ],
+   "size": [
+    8,
+    3,
+    4
+   ],
+   "uv": [
+    30,
+    0
+   ]
+  },
+  {
+   "name": "pocket",
+   "origin": [
+    -3,
+    6,
+    5.5
+   ],
+   "size": [
+    6,
+    3,
+    1
+   ],
+   "uv": [
+    40,
+    12
+   ]
+  },
+  {
+   "name": "zip",
+   "origin": [
+    -3,
+    6,
+    6.4
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    19
+   ]
+  },
+  {
+   "name": "buckle",
+   "origin": [
+    -1,
+    2.5,
+    6.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    54,
+    12
+   ]
+  },
+  {
+   "name": "bottle_l",
+   "origin": [
+    4,
+    5,
+    3
+   ],
+   "size": [
+    1,
+    4,
+    2
+   ],
+   "uv": [
+    28,
+    12
+   ]
+  },
+  {
+   "name": "bottle_r",
+   "origin": [
+    -5,
+    5,
+    3
+   ],
+   "size": [
+    1,
+    4,
+    2
+   ],
+   "uv": [
+    34,
+    12
+   ]
+  },
+  {
+   "name": "strap_fl",
+   "origin": [
+    2,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    22,
+    0
+   ]
+  },
+  {
+   "name": "strap_tl",
+   "origin": [
+    2,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    1,
+    6
+   ],
+   "uv": [
+    0,
+    12
+   ]
+  },
+  {
+   "name": "strap_fr",
+   "origin": [
+    -3,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    8,
+    1
+   ],
+   "uv": [
+    26,
+    0
+   ]
+  },
+  {
+   "name": "strap_tr",
+   "origin": [
+    -3,
+    -0.75,
+    -2.75
+   ],
+   "size": [
+    1,
+    1,
+    6
+   ],
+   "uv": [
+    14,
+    12
+   ]
+  }
+ ]
+}

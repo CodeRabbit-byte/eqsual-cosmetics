@@ -1,0 +1,141 @@
+{
+ "name": "Headphones",
+ "slot": "head",
+ "category": "accessories",
+ "order": 24,
+ "og": false,
+ "tags": [
+  "music",
+  "audio",
+  "gaming",
+  "headset",
+  "ears"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "band",
+   "origin": [
+    -6,
+    -9.5,
+    -1
+   ],
+   "size": [
+    12,
+    1,
+    2
+   ],
+   "uv": [
+    0,
+    10
+   ]
+  },
+  {
+   "name": "post",
+   "origin": [
+    5,
+    -9.5,
+    -1
+   ],
+   "size": [
+    1,
+    4,
+    2
+   ],
+   "uv": [
+    48,
+    0
+   ]
+  },
+  {
+   "name": "cup",
+   "origin": [
+    4.75,
+    -6,
+    -2.5
+   ],
+   "size": [
+    2,
+    5,
+    5
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "disc",
+   "origin": [
+    6.75,
+    -5.5,
+    -2
+   ],
+   "size": [
+    1,
+    4,
+    4
+   ],
+   "uv": [
+    28,
+    0
+   ]
+  },
+  {
+   "name": "post_r",
+   "origin": [
+    -6,
+    -9.5,
+    -1
+   ],
+   "size": [
+    1,
+    4,
+    2
+   ],
+   "uv": [
+    54,
+    0
+   ]
+  },
+  {
+   "name": "cup_r",
+   "origin": [
+    -6.75,
+    -6,
+    -2.5
+   ],
+   "size": [
+    2,
+    5,
+    5
+   ],
+   "uv": [
+    14,
+    0
+   ]
+  },
+  {
+   "name": "disc_r",
+   "origin": [
+    -7.75,
+    -5.5,
+    -2
+   ],
+   "size": [
+    1,
+    4,
+    4
+   ],
+   "uv": [
+    38,
+    0
+   ]
+  }
+ ]
+}

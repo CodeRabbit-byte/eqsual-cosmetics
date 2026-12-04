@@ -1,0 +1,125 @@
+{
+ "name": "Bear Ears",
+ "slot": "head",
+ "category": "animal",
+ "order": 21,
+ "og": false,
+ "tags": [
+  "bear",
+  "teddy",
+  "brown",
+  "cute",
+  "animal",
+  "ears"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "outer",
+   "origin": [
+    1.5,
+    -11.5,
+    -1
+   ],
+   "size": [
+    3,
+    3,
+    2
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "round",
+   "origin": [
+    2,
+    -12.5,
+    -0.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ]
+  },
+  {
+   "name": "inner",
+   "origin": [
+    2,
+    -11,
+    -1.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    20,
+    0
+   ]
+  },
+  {
+   "name": "outer_r",
+   "origin": [
+    -4.5,
+    -11.5,
+    -1
+   ],
+   "size": [
+    3,
+    3,
+    2
+   ],
+   "uv": [
+    10,
+    0
+   ]
+  },
+  {
+   "name": "round_r",
+   "origin": [
+    -4,
+    -12.5,
+    -0.5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    38,
+    0
+   ]
+  },
+  {
+   "name": "inner_r",
+   "origin": [
+    -4,
+    -11,
+    -1.5
+   ],
+   "size": [
+    2,
+    2,
+    1
+   ],
+   "uv": [
+    26,
+    0
+   ]
+  }
+ ]
+}

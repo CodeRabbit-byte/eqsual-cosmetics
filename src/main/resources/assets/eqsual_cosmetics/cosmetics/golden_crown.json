@@ -1,5 +1,6 @@
 {
  "name": "Golden Crown",
+ "slot": "head",
  "category": "crowns",
  "order": 3,
  "og": true,
@@ -9,6 +10,7 @@
   "king"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

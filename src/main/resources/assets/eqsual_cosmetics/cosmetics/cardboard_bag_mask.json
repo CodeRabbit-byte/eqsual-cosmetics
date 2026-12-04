@@ -1,5 +1,6 @@
 {
  "name": "Cardboard Bag Mask",
+ "slot": "head",
  "category": "masks",
  "order": 18,
  "og": false,
@@ -9,9 +10,12 @@
   "box",
   "mask",
   "anonymous",
-  "cardboard"
+  "cardboard",
+  "gta",
+  "heist"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64
@@ -21,7 +25,7 @@
    "name": "bag",
    "origin": [
     -5,
-    -11,
+    -11.5,
     -5
    ],
    "size": [
@@ -35,10 +39,27 @@
    ]
   },
   {
-   "name": "fold1",
+   "name": "lip",
+   "origin": [
+    -5,
+    -12.5,
+    -5
+   ],
+   "size": [
+    10,
+    1,
+    10
+   ],
+   "uv": [
+    0,
+    22
+   ]
+  },
+  {
+   "name": "neck",
    "origin": [
     -4,
-    -13,
+    -13.5,
     -4
    ],
    "size": [
@@ -48,24 +69,142 @@
    ],
    "uv": [
     0,
-    22
+    33
    ]
   },
   {
-   "name": "fold2",
+   "name": "c1",
    "origin": [
     -3,
-    -14,
+    -15.5,
     -3
    ],
    "size": [
     6,
-    1,
+    2,
     6
    ],
    "uv": [
     32,
-    22
+    33
+   ],
+   "pivot": [
+    0,
+    -13.5,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    8
+   ]
+  },
+  {
+   "name": "c2",
+   "origin": [
+    -2,
+    -17,
+    -2
+   ],
+   "size": [
+    4,
+    2,
+    4
+   ],
+   "uv": [
+    0,
+    43
+   ],
+   "pivot": [
+    0,
+    -15.5,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -12
+   ]
+  },
+  {
+   "name": "c3",
+   "origin": [
+    -1,
+    -18.5,
+    -1
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    43
+   ],
+   "pivot": [
+    0,
+    -17,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    25
+   ]
+  },
+  {
+   "name": "flapA",
+   "origin": [
+    2,
+    -16,
+    -1
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    24,
+    43
+   ],
+   "pivot": [
+    2,
+    -15.5,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    -25
+   ]
+  },
+  {
+   "name": "flapB",
+   "origin": [
+    -5,
+    -15.5,
+    -1
+   ],
+   "size": [
+    3,
+    1,
+    2
+   ],
+   "uv": [
+    34,
+    43
+   ],
+   "pivot": [
+    -2,
+    -15,
+    0
+   ],
+   "rotation": [
+    0,
+    0,
+    25
    ]
   }
  ]

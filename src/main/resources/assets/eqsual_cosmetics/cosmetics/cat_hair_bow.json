@@ -1,0 +1,125 @@
+{
+ "name": "Cat Hair Bow",
+ "slot": "head",
+ "category": "accessories",
+ "order": 22,
+ "og": false,
+ "tags": [
+  "cat",
+  "bow",
+  "ribbon",
+  "cute",
+  "kitty",
+  "hair"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "loop_l",
+   "origin": [
+    -4,
+    -11.5,
+    -2.5
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "loop_r",
+   "origin": [
+    1,
+    -11.5,
+    -2.5
+   ],
+   "size": [
+    3,
+    3,
+    1
+   ],
+   "uv": [
+    8,
+    0
+   ]
+  },
+  {
+   "name": "knot",
+   "origin": [
+    -1,
+    -11,
+    -3
+   ],
+   "size": [
+    2,
+    2,
+    2
+   ],
+   "uv": [
+    16,
+    0
+   ]
+  },
+  {
+   "name": "ear_l",
+   "origin": [
+    -1,
+    -12,
+    -3
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    24,
+    0
+   ]
+  },
+  {
+   "name": "ear_r",
+   "origin": [
+    0,
+    -12,
+    -3
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    28,
+    0
+   ]
+  },
+  {
+   "name": "bell",
+   "origin": [
+    -0.5,
+    -9,
+    -3.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    32,
+    0
+   ]
+  }
+ ]
+}

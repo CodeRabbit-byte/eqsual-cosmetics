@@ -1,0 +1,40 @@
+{
+ "name": "Corgi Cape",
+ "slot": "cape",
+ "category": "dogs",
+ "order": 55,
+ "og": false,
+ "tags": [
+  "corgi",
+  "dog",
+  "puppy",
+  "fluffy",
+  "butt",
+  "cape"
+ ],
+ "fullbright": false,
+ "motion": "cape",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "cape",
+   "origin": [
+    -5,
+    0,
+    2.4
+   ],
+   "size": [
+    10,
+    16,
+    1
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 {
  "name": "Viking Helmet",
+ "slot": "head",
  "category": "hats",
  "order": 13,
  "og": true,
@@ -11,6 +12,7 @@
   "hat"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64

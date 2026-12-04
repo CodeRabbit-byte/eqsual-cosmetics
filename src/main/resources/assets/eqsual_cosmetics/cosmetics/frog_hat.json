@@ -1,0 +1,177 @@
+{
+ "name": "Frog Hat",
+ "slot": "head",
+ "category": "animal",
+ "order": 19,
+ "og": false,
+ "tags": [
+  "frog",
+  "toad",
+  "green",
+  "cute",
+  "animal",
+  "hat"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "dome",
+   "origin": [
+    -4.5,
+    -11,
+    -4.5
+   ],
+   "size": [
+    9,
+    3,
+    9
+   ],
+   "uv": [
+    0,
+    0
+   ],
+   "inflate": 0.25
+  },
+  {
+   "name": "crown",
+   "origin": [
+    -3.5,
+    -12,
+    -3.5
+   ],
+   "size": [
+    7,
+    1,
+    7
+   ],
+   "uv": [
+    36,
+    0
+   ]
+  },
+  {
+   "name": "eye_l",
+   "origin": [
+    0.5,
+    -14.5,
+    -3
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    12
+   ]
+  },
+  {
+   "name": "eye_r",
+   "origin": [
+    -3.5,
+    -14.5,
+    -3
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    12,
+    12
+   ]
+  },
+  {
+   "name": "lid_l",
+   "origin": [
+    0.5,
+    -15.5,
+    -3
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    24,
+    12
+   ]
+  },
+  {
+   "name": "lid_r",
+   "origin": [
+    -3.5,
+    -15.5,
+    -3
+   ],
+   "size": [
+    3,
+    1,
+    3
+   ],
+   "uv": [
+    36,
+    12
+   ]
+  },
+  {
+   "name": "cheek_l",
+   "origin": [
+    2,
+    -9.5,
+    -5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    48,
+    12
+   ]
+  },
+  {
+   "name": "cheek_r",
+   "origin": [
+    -4,
+    -9.5,
+    -5
+   ],
+   "size": [
+    2,
+    1,
+    1
+   ],
+   "uv": [
+    54,
+    12
+   ]
+  },
+  {
+   "name": "mouth",
+   "origin": [
+    -3,
+    -9,
+    -4.9
+   ],
+   "size": [
+    6,
+    1,
+    1
+   ],
+   "uv": [
+    0,
+    18
+   ]
+  }
+ ]
+}

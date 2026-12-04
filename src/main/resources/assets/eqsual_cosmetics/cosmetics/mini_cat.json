@@ -1,0 +1,288 @@
+{
+ "name": "Mini Cat",
+ "slot": "shoulder",
+ "category": "pets",
+ "order": 42,
+ "og": false,
+ "tags": [
+  "cat",
+  "kitten",
+  "orange",
+  "tabby",
+  "pet",
+  "buddy"
+ ],
+ "fullbright": false,
+ "motion": "none",
+ "texture_size": [
+  64,
+  64
+ ],
+ "parts": [
+  {
+   "name": "body",
+   "origin": [
+    4.5,
+    -3,
+    -1.5
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    0,
+    0
+   ]
+  },
+  {
+   "name": "head",
+   "origin": [
+    4.5,
+    -6,
+    -2
+   ],
+   "size": [
+    3,
+    3,
+    3
+   ],
+   "uv": [
+    12,
+    0
+   ]
+  },
+  {
+   "name": "ear_l",
+   "origin": [
+    6.5,
+    -7,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    48,
+    0
+   ]
+  },
+  {
+   "name": "ear_r",
+   "origin": [
+    4.5,
+    -7,
+    -1.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    52,
+    0
+   ]
+  },
+  {
+   "name": "paw_l",
+   "origin": [
+    6.25,
+    -1,
+    -2.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    56,
+    0
+   ]
+  },
+  {
+   "name": "paw_r",
+   "origin": [
+    4.75,
+    -1,
+    -2.5
+   ],
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "uv": [
+    60,
+    0
+   ]
+  },
+  {
+   "name": "ct0",
+   "origin": [
+    5.5,
+    -1.5,
+    1.5
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    24,
+    0
+   ],
+   "pivot": [
+    6,
+    -1,
+    1.5
+   ],
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 12,
+    "speed": 0.16,
+    "phase": 0.0,
+    "offset": 0.0,
+    "walk": 0.8,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "ct1",
+   "parent": "ct0",
+   "origin": [
+    -0.5,
+    -0.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    30,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    2
+   ],
+   "rotation": [
+    35,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 12,
+    "speed": 0.16,
+    "phase": 0.7,
+    "offset": 0.0,
+    "walk": 0.8,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "ct2",
+   "parent": "ct1",
+   "origin": [
+    -0.5,
+    -0.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    36,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    2
+   ],
+   "rotation": [
+    35,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 12,
+    "speed": 0.16,
+    "phase": 1.4,
+    "offset": 0.0,
+    "walk": 0.8,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  },
+  {
+   "name": "ct3",
+   "parent": "ct2",
+   "origin": [
+    -0.5,
+    -0.5,
+    0
+   ],
+   "size": [
+    1,
+    1,
+    2
+   ],
+   "uv": [
+    42,
+    0
+   ],
+   "pivot": [
+    0,
+    0,
+    2
+   ],
+   "rotation": [
+    30,
+    0,
+    0
+   ],
+   "anim": {
+    "type": "rot",
+    "axis": "y",
+    "amp": 12,
+    "speed": 0.16,
+    "phase": 2.0999999999999996,
+    "offset": 0.0,
+    "walk": 0.8,
+    "radius": 0.0,
+    "bob": 0.0,
+    "bob_speed": 0.09,
+    "face": false
+   }
+  }
+ ]
+}

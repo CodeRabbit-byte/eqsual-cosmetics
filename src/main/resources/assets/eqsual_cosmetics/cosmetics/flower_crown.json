@@ -1,5 +1,6 @@
 {
  "name": "Flower Crown",
+ "slot": "head",
  "category": "crowns",
  "order": 11,
  "og": true,
@@ -11,6 +12,7 @@
   "cute"
  ],
  "fullbright": false,
+ "motion": "none",
  "texture_size": [
   64,
   64
